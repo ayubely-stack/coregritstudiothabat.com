@@ -185,7 +185,8 @@ window.COREGRIT_I18N = {
       ourGames: "Our games",
       badgePlay: "Play",
       featured: "Featured",
-      rights: "CoreGrit Studio. All rights reserved.",
+      privacy: "Privacy Policy",
+      rights: "COREGRIT STUDIO LLC. All rights reserved.",
     },
   },
 
@@ -372,7 +373,8 @@ window.COREGRIT_I18N = {
       ourGames: "Nos jeux",
       badgePlay: "Jouer",
       featured: "À la une",
-      rights: "CoreGrit Studio. Tous droits réservés.",
+      privacy: "Politique de confidentialité",
+      rights: "COREGRIT STUDIO LLC. Tous droits réservés.",
     },
   },
 
@@ -559,7 +561,8 @@ window.COREGRIT_I18N = {
       ourGames: "Nuestros juegos",
       badgePlay: "Jugar",
       featured: "Destacados",
-      rights: "CoreGrit Studio. Todos los derechos reservados.",
+      privacy: "Política de privacidad",
+      rights: "COREGRIT STUDIO LLC. Todos los derechos reservados.",
     },
   },
 };

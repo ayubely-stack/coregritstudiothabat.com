@@ -27,7 +27,7 @@
     "sameAs": ["https://play.google.com/store/apps/dev?id=8961250031611698839"],
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "117 S Lexington Street Ste 100",
+      "streetAddress": "117 S Lexington St Ste 100",
       "addressLocality": "Harrisonville",
       "addressRegion": "MO",
       "postalCode": "64701",
@@ -40,7 +40,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=14">
+  <link rel="stylesheet" href="styles.css?v=15">
   <script>
     document.documentElement.classList.add("js");
     if (performance.getEntriesByType?.("navigation")[0]?.type === "reload") {
@@ -49,7 +49,7 @@
       window.scrollTo(0, 0);
     }
   </script>
-  <script src="i18n.js?v=3" defer></script>
+  <script src="i18n.js?v=5" defer></script>
   <script src="script.js?v=10" defer></script>
 </head>
 <body>
@@ -616,7 +616,7 @@
               <span class="copy-toast" role="status" aria-live="polite"></span>
             </li>
             <li><a class="contact-item js-store" href="https://play.google.com/store/apps/dev?id=8961250031611698839" target="_blank" rel="noopener"><span class="chip-icon lg-orb"><svg class="ico ico-color" aria-hidden="true"><use href="#i-gplay"/></svg></span><span><small data-i18n="contact.storeLabel">Store</small><span data-i18n="contact.storeValue">CoreGrit Studio on Google Play</span></span></a></li>
-            <li><div class="contact-item"><span class="chip-icon lg-orb"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></span><span><small data-i18n="contact.addressLabel">Address</small>117 S Lexington Street Ste 100, Harrisonville, MO 64701, US</span></div></li>
+            <li><div class="contact-item"><span class="chip-icon lg-orb"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></span><span><small data-i18n="contact.addressLabel">Address</small>117 S Lexington St Ste 100, Harrisonville, MO 64701, US</span></div></li>
           </ul>
         </div>
 
@@ -668,6 +668,7 @@
             <li><a href="#about" data-i18n="nav.about">Who we are</a></li>
             <li><a href="#services" data-i18n="nav.services">What we do</a></li>
             <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            <li><a href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a></li>
           </ul>
         </div>
         <div>
@@ -682,17 +683,21 @@
           <h3 data-i18n="footer.colContact">Contact</h3>
           <ul>
             <li><a href="mailto:contact@coregritstudio.com">contact@coregritstudio.com</a></li>
-            <li><span>117 S Lexington Street Ste 100<br>Harrisonville, MO 64701, US</span></li>
+            <li><span>117 S Lexington St Ste 100<br>Harrisonville, MO 64701, US</span></li>
           </ul>
         </div>
       </div>
     </div>
     <div class="container footer-bottom">
       <a class="brand brand-sm" href="#top"><svg class="brand-mark" aria-hidden="true"><use href="#i-logo"/></svg><span>CoreGrit Studio</span></a>
-      <p>© <span id="year">2026</span> <span data-i18n="footer.rights">CoreGrit Studio. All rights reserved.</span></p>
+      <p class="footer-bottom-meta">
+        <span>© <span id="year">2026</span> <span data-i18n="footer.rights">COREGRIT STUDIO LLC. All rights reserved.</span></span>
+        <span aria-hidden="true">·</span>
+        <a class="footer-policy-link" href="privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a>
+      </p>
     </div>
     <div class="container footer-legal">
-      <address><strong>COREGRIT STUDIO LLC</strong> <span aria-hidden="true">·</span> 117 S Lexington Street Ste 100, Harrisonville, CASS COUNTY, MO 64701, US</address>
+      <address><strong>COREGRIT STUDIO LLC</strong> <span aria-hidden="true">·</span> 117 S Lexington St Ste 100, Harrisonville, MO 64701, US</address>
     </div>
   </footer>
 
